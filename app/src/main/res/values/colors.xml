@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primario">#5146B9</color>
+    <color name="oscuro">#242044</color>
+    <color name="fondo">#F6F4FB</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="suave">#EDE9FA</color>
+    <color name="borde">#E1DDED</color>
+    <color name="texto">#24213C</color>
+    <color name="texto_secundario">#625D76</color>
+    <color name="alerta_verde">#136A46</color>
+    <color name="alerta_ambar">#8A520B</color>
+    <color name="alerta_rojo">#AD302E</color>
+    <color name="deshabilitado">#777286</color>
+    <color name="morado">@color/primario</color>
+    <color name="lavanda">@color/suave</color>
+    <color name="hero_texto">#E5E0F6</color>
+    <color name="hero_verde">#9BEAC4</color>
+    <color name="hero_rojo">#FFB8B2</color>
+    <color name="hero_acento">#D9D0FF</color>
+    <color name="suave_ambar">#FFF0D8</color>
+    <color name="suave_rojo">#FCE8E7</color>
+    <color name="hero_boton">#E7DFFF</color>
+    <color name="panel_gradiente">#51458C</color>
+</resources>

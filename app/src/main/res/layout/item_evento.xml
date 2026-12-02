@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/fondo_tarjeta" android:padding="16dp" android:foreground="?attr/selectableItemBackground">
+    <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_eventos" android:importantForAccessibility="no" android:background="@drawable/fondo_icono" android:padding="9dp" android:tint="@color/primario" android:id="@+id/item_icono" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/texto" android:textStyle="bold" android:id="@+id/item_tipo" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/texto_secundario" android:id="@+id/item_fecha" android:layout_marginTop="4dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/texto" android:id="@+id/item_intensidad" android:layout_marginTop="5dp" />
+    </LinearLayout>
+    <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_flecha" android:importantForAccessibility="no" />
+</LinearLayout>

@@ -1,0 +1,23 @@
+
+# Configuración local de Android Studio
+*.iml
+.idea/
+.gradle/
+local.properties
+
+# Archivos generados durante la compilación
+**/build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Archivos del sistema
+.DS_Store
+
+# Aplicaciones compiladas
+*.apk
+*.aab
+
+# Archivos de firma
+*.keystore
+*.jks
